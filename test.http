@@ -1,0 +1,85 @@
+### Sucuklu Yumurtayı Güncelleyen Kesin İstek
+PUT http://localhost:5168/api/Recipes/3
+Content-Type: application/json
+
+{
+  "id": 3,
+  "recipeName": "Sucuklu Yumurta",
+  "categoryName": "Kahvaltılıklar",
+  "baseServings": 2,
+  "preparationTime": 5,
+  "cookingTime": 5,
+  "difficulty": "Kolay"
+}
+
+### Deneme Amaçlı Çikolatalı Sufleyi (ID: 2) Tamamen Silme İsteği
+DELETE http://localhost:5168/api/Recipes/2
+
+### Sucuklu Yumurtaya Malzeme (Yumurta) Ekleme
+POST http://localhost:5168/api/Recipes
+Content-Type: application/json
+
+{
+  "recipeName": "Sucuklu Yumurta",
+  "categoryName": "Kahvaltılıklar",
+  "baseServings": 2,
+  "preparationTime": 5,
+  "cookingTime": 5,
+  "difficulty": "Kolay",
+  "recipeIngredients": [
+    {
+      "ingredientId": 1,
+      "amount": 2,
+      "unit": "Adet"
+    }
+  ],
+  "recipeSteps": [
+    {
+      "stepNumber": 1,
+      "instruction": "Tavada sucukları hafifçe arkalı önlü pişirin, ardından yumurtaları kırın."
+    }
+  ]
+}
+### 
+DELETE http://localhost:5168/api/Recipes/4
+
+
+DELETE http://localhost:5168/api/Recipes/5
+
+###
+DELETE http://localhost:5168/api/Recipes/6
+
+### Sıfırdan, İçerisi Tamamen Dolu Muhteşem Bir Yumurta Ekleme
+POST http://localhost:5168/api/Recipes
+Content-Type: application/json
+
+{
+  "recipeName": "Sucuklu Yumurta",
+  "categoryName": "Kahvaltılıklar",
+  "baseServings": 2,
+  "preparationTime": 5,
+  "cookingTime": 5,
+  "difficulty": "Kolay",
+  "recipeIngredients": [
+    {
+      "ingredientId": 3,
+      "amount": 3,
+      "unit": "Adet"
+    },
+    {
+      "ingredientId": 4,
+      "amount": 50,
+      "unit": "Gram"
+    }
+  ],
+  "recipeSteps": [
+    {
+      "stepNumber": 1,
+      "instruction": "Tavaya dilimlenmiş sucukları dizip arkalı önlü hafifçe pişirin."
+    },
+    {
+      "stepNumber": 2,
+      "instruction": "Üzerine yumurtaları kırın ve pişmeye bırakın."
+    }
+  ]
+}

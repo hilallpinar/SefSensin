@@ -1,0 +1,6 @@
+@sefsensinAPI_HostAddress = http://localhost:5168
+
+GET {{sefsensinAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
